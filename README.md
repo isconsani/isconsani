@@ -18,5 +18,3 @@ Engenheira de software full stack, com foco em .NET. Programo desde 2016 e traba
 <img width="450em" alt="Status Github Isa" src="https://github-readme-stats.vercel.app/api?username=isconsani&show_icons=true&theme=dracula" />
 <img width="380em" alt="Most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=isconsani&layout=compact&theme=dracula"/>
 </div>
-
-![Snake animation](https://github.com/rodrigofurlaneti/rodrigofurlaneti/blob/main/github-contribution-grid-snake-dark.svg)
