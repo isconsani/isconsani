@@ -1,12 +1,13 @@
-## Oii, eu sou a Isa :D
+# Oi, eu sou a Isa 👋
 
-### Sou Desenvolvedora Full Stack!
+Engenheira de software full stack, com foco em .NET. Programo desde 2016 e trabalho na área desde 2022.
 
-- 🌱 Atualmente trabalho com C# | ASP.NET Core | SQL Server | Javascript 
-- 🧹 Sou defensora de boas práticas e princípios de código limpo
-- 💻 Apaixonada por aprender novas tecnologias e transformar ideias em soluções 
+- 🔧 APIs, microsserviços e integrações com C# e ASP.NET Core
+- 📨 Mensageria com Azure Service Bus e RabbitMQ
+- 🤖 IA aplicada à leitura e extração de dados de documentos
+- 🔐 Estudando cybersecurity
 
-Não sou muito ativa aqui mas aos poucos vou mudando isso 😊
+**Stack:** C# · ASP.NET Core · SQL Server · MongoDB · Redis · Azure · JavaScript
 
 ### Conecte-se comigo:
 <div>
